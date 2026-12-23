@@ -1,0 +1,10 @@
+variable,description,type,unite_modalites,plage,manquantes_pct,role
+species,Espèce du manchot,Catégoriel nominal,"Adelie, Chinstrap, Gentoo",3 modalités,0.0%,Utile (groupe principal)
+island,Île d'observation,Catégoriel nominal,"Torgersen, Biscoe, Dream",3 modalités,0.0%,Utile (contexte)
+bill_length_mm,Longueur du bec,Numérique continu,mm,32.1 - 59.6,0.6%,Complémentaire
+bill_depth_mm,Profondeur du bec,Numérique continu,mm,13.1 - 21.5,0.6%,Complémentaire
+flipper_length_mm,Longueur de la nageoire,Numérique continu,mm,172 - 231,0.6%,Utile (cible)
+body_mass_g,Masse corporelle,Numérique continu,g,2700 - 6300,0.6%,Utile (cible)
+sex,Sexe du manchot,Catégoriel nominal,"Male, Female (Unknown après nettoyage)",2 modalités,3.2%,Utile (groupe principal)
+body_mass_kg,Masse corporelle en kg (dérivée),Numérique continu,kg,2.7 - 6.3,0.0% (après nettoyage),Lecture
+ratio_bec,Longueur / profondeur du bec (dérivée),Numérique continu,sans unité,voir describe(),0.0% (après nettoyage),Complémentaire
